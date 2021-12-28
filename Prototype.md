@@ -1,2 +1,1 @@
-옵션
-d
+https://www.figma.com/file/Kh9k63dOwcF6ywUamKIr76/CloudLounge?node-id=0%3A1
