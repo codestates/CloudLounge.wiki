@@ -2,18 +2,18 @@
 
 ### 팀
 
-* Worklog
-* Team Rule
+* [Worklog]
+* [Team Rule]
 
 ### 기획
 
-* Requirements
-* DB schema
-* Prototype
-* Wireframe
-* UI Design
-* Final App View
-* API
-* FlowChart
+* [Requirements]
+* [DB schema]
+* [Prototype]
+* [Wireframe]
+* [UI Design]
+* [Final App View]
+* [API]
+* [FlowChart]
 
 ### Tech Stacks
