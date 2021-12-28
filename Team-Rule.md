@@ -1,5 +1,3 @@
-필수
-
 커밋 메시지 규칙
 커밋 메시지는 제목과 본문으로 나누어 집니다. 한 줄만 작성해도 설명이 충분하다면 제목만으로도 괜찮습니다. 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 본문을 작성할 수 있습니다. 다음은 제목과 본문을 작성하는 규칙입니다.
 
@@ -13,6 +11,7 @@
 예시
 Feat: Add get data api function
 !BREAKING CHANGE: change API arguments
+
 Lint 규칙
 semistandard 를 따릅니다.
 주요 규칙
@@ -23,6 +22,7 @@ var 는 사용하지 않습니다.
 키워드 다음엔 스페이스 하나를 띄워주세요.
 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
+
 브랜치 이름 형식
 종류	사용패턴	특징
 main	main	프로덕션 스냅샷
@@ -43,7 +43,7 @@ PR 형식
 
 PR 제목
 
-[Client] / #88 / edit: readme
+[Client] / edit: readme
 PR 본문
 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
@@ -88,8 +88,9 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 
 변수 이름 - Camel-case
 clientLogin
-파일 & 생성자 이름 - Pascal-case
+생성자 이름 - Pascal-case
 ClientSide
+
 node & npm 버전 통일
-Node v12.18.2
-NPM v6.14.5
+Node v16.13.0
+NPM v8.1.0
