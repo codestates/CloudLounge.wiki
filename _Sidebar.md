@@ -9,7 +9,7 @@
 
 * [Requirements](https://github.com/codestates/CloudLounge/wiki/Requirements)
 * [DB schema](https://github.com/codestates/CloudLounge/wiki/DB-Schema)
-* [Prototype](https://github.com/codestates/CloudLounge/wiki/Prototype)
+* [Prototype](https://www.figma.com/file/Kh9k63dOwcF6ywUamKIr76/CloudLounge?node-id=0%3A1)
 * [Wireframe](https://github.com/codestates/CloudLounge/wiki/Wireframe)
 * [UI Design](https://github.com/codestates/CloudLounge/wiki/UI-Design)
 * [Final App View](https://github.com/codestates/CloudLounge/wiki/Final-App-View)
