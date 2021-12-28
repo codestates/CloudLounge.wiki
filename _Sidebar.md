@@ -8,7 +8,7 @@
 ### 기획
 
 * [Requirements]
-* [DB schema]
+* [DB schema](https://github.com/codestates/CloudLounge/wiki/DB-Schema)
 * [Prototype]
 * [Wireframe]
 * [UI Design]
