@@ -13,7 +13,7 @@
 * [Wireframe](https://github.com/codestates/CloudLounge/wiki/Wireframe)
 * [UI Design](https://github.com/codestates/CloudLounge/wiki/UI-Design)
 * [Final App View](https://github.com/codestates/CloudLounge/wiki/Final-App-View)
-* [API Document](https://github.com/codestates/CloudLounge/wiki/API-Documents)
+* [API](https://documenter.getpostman.com/view/17359719/UVRGDj9o)
 * [FlowChart](https://github.com/codestates/CloudLounge/wiki/Flow-Chart)
 
 ### [Tech Stacks](https://github.com/codestates/CloudLounge/wiki/Tech-Stacks)
