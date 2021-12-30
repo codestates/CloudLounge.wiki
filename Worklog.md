@@ -1,7 +1,26 @@
-도준혁
+<details>
+<summary>도준혁</summary>
+<div markdown="1">
 
-공윤배
+* 프론트엔드
 
-이승재
+</div>
+</details>
 
-토글로 만들기
+<details>
+<summary>공윤배</summary>
+<div markdown="1">
+
+* 프론트엔드
+
+</div>
+</details>
+
+<details>
+<summary>이승재</summary>
+<div markdown="1">
+
+* 백엔드
+
+</div>
+</details>
