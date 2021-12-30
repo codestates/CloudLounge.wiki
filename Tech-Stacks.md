@@ -28,7 +28,4 @@
 ![ELB](https://img.shields.io/badge/elb-6DA55F?style=for-the-badge&logo=elb&logoColor=white)
 ![RDS](https://img.shields.io/badge/rds-%23404d59.svg?style=for-the-badge&logo=rds&logoColor=%2361DAFB)
 ![CodePipeline](https://img.shields.io/badge/Codepipeline-%23E34F26.svg?style=for-the-badge&logo=&logoColor=whitee)
-
-# Dev Env
-
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)  
