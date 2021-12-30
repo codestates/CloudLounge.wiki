@@ -30,10 +30,10 @@
    * ORM 사용 (sequelize, typeorm 권장)
 
 4. DevOps
-   * [코드] precommit 단계에서 semistandard 적용
-   * [릴리즈] 깃허브 커밋메세지 규칙 합의
-   * [코드] 버전 규칙 합의
-   * [릴리즈] PR 형식 합의
+   * precommit 단계에서 semistandard 적용
+   * 깃허브 커밋메세지 규칙 합의
+   * 버전 규칙 합의
+   * PR 형식 합의
 
 
 
@@ -52,10 +52,10 @@
 -
 
 4. DevOps
-   * [배포] 배포 자동화 설정
-   * [배포] 도메인 구매 및 HTTPS 배포
-   * [테스트] w3c validator 통과
-   * [테스트] husky로 커밋 메시지 규칙 자동 체크
+   * 배포 자동화 설정
+   * 도메인 구매 및 HTTPS 배포
+   * w3c validator 통과
+   * husky로 커밋 메시지 규칙 자동 체크
 
 
 ## NightMare
