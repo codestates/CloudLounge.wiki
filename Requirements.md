@@ -4,7 +4,7 @@
 
 1. 시스템 아키텍처
 
-   * JWT를 이용한 로그인 구현
+   * JWT를 이용한 토큰기반 로그인 구현
    * 권한 부여(Authorization)에 따른 기능의 접근 제한 구현 (예- 일반 사용자, 관리자 권한)
    * OAuth 2.0을 이용한 소셜 로그인
 
@@ -16,18 +16,17 @@
    * 회원 탈퇴나 리소스 삭제시 확인(confirm) 모달 제공
    * 마이페이지를 통해 사용자 개인정보 수정 기능 제공
    * (소셜 로그인이 아닐 경우) 비밀번호 수정 기능 제공
-   * 라이브러리를 사용하지 않고 React 컴포넌트 직접 작성 (탭, 드랍다운, 모달 등)
-   * 상품 혹은 데이터를 API로 받아 와서 리스트 구현
+   * 커스텀 React 컴포넌트로 모달 제공
    * 3rd-party API 호출
    * 모바일 환경 대응 및 반응형 웹
    * 위치 기반 기능
    * 지도 API 사용 (오버레이, 핀)
 
 3. 스키마 및 API
-   * N:M (다대다) 관계 설정
+   * N:M 관계 설정
    * ERD (DB Diagram) 작성
-   * API 작성 툴 (Swagger, Postman, Gitbook API) 을 사용하여 요청/응답 및 JSON 키/값 형식 기술
-   * ORM 사용 (sequelize, typeorm 권장)
+   * Postman을 사용하여 API 문서 작성
+   * sequelize ORM 사용 
 
 4. DevOps
    * precommit 단계에서 semistandard 적용
@@ -61,7 +60,7 @@
 
 1. 시스템 아키텍처
    * next.js를 사용한 Server Side Rendering 적용
-   * React custom hook 만들어서 쓰기
+   * React custom hook 사용
 
 2. UI/UX
    * 추천 시스템 구현
