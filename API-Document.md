@@ -1,5 +1,8 @@
-[gitbook에서 확인하기](https://seungjae-lee-1.gitbook.io/cloudlounge/)
-===
+# [gitbook에서 확인하기](https://seungjae-lee-1.gitbook.io/cloudlounge/)
+
+💡 아래글자를 클릭하면 상세내용을 볼 수 있습니다.
+
+<br>
 <details>
 <summary>user</summary>
 <div markdown="1">
@@ -10,36 +13,33 @@
 <img width="825" alt="회원정보 조회" src="https://user-images.githubusercontent.com/69967264/150260985-9475d2ad-1ed4-43a2-b80e-1143d213f70d.png">
 <img width="825" alt="회원정보 수정" src="https://user-images.githubusercontent.com/69967264/150260981-c5abe285-abef-42cd-b964-dd5fc0cf8566.png">
 <img width="825" alt="회원탈퇴" src="https://user-images.githubusercontent.com/69967264/150260986-a6e5e102-d726-497f-badc-4a4460e7887c.png">
-
 </div>
 </details>
 
 
+<br>
 <details>
 <summary>oauth</summary>
 <div markdown="1">
 <br>
 내용물2
-
 </div>
 </details>
 
-
+<br>
 <details>
 <summary>lounge</summary>
 <div markdown="1">
 <br>
 내용물3
-
 </div>
 </details>
 
-
+<br>
 <details>
 <summary>admin</summary>
 <div markdown="1">
 <br>
 내용물4
-
 </div>
 </details>
