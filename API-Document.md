@@ -1,4 +1,4 @@
-[gitbook에서 API 확인하기](https://seungjae-lee-1.gitbook.io/cloudlounge/)
+[gitbook에서 확인하기](https://seungjae-lee-1.gitbook.io/cloudlounge/)
 ===
 <details>
 <summary>user</summary>
