@@ -13,7 +13,7 @@
 <details>
 <summary>oauth</summary>
 <div markdown="1">
-
+<br>
 내용물2
 
 </div>
@@ -23,7 +23,7 @@
 <details>
 <summary>lounge</summary>
 <div markdown="1">
-  
+<br>
 내용물3
 
 </div>
@@ -33,7 +33,7 @@
 <details>
 <summary>admin</summary>
 <div markdown="1">
-
+<br>
 내용물4
 
 </div>
