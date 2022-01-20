@@ -32,7 +32,10 @@
 <summary>lounge</summary>
 <div markdown="1">
 <br>
-내용물3
+<img width="748" alt="전체라운지" src="https://user-images.githubusercontent.com/69967264/150263666-5c71f0a8-7435-4e3e-baf8-fff9f5694dad.png">
+<img width="748" alt="특정라운지" src="https://user-images.githubusercontent.com/69967264/150263669-0e0c6242-5056-4d63-a57a-d9a3be6aacd9.png">
+<img width="748" alt="댓글쓰기" src="https://user-images.githubusercontent.com/69967264/150263647-5cf1e54f-df02-47f8-9d2a-9fa4e7ab7115.png">
+<img width="748" alt="신고하기" src="https://user-images.githubusercontent.com/69967264/150263663-63035e6a-5c6e-4549-bbbd-52cbba23d0eb.png">
 </div>
 </details>
 
