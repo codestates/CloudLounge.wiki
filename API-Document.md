@@ -1,6 +1,6 @@
 # [gitbook에서 확인하기](https://seungjae-lee-1.gitbook.io/cloudlounge/)
 
-💡 아래글자를 클릭하면 상세내용을 볼 수 있습니다.
+💡 아래의 글자를 클릭하면 상세내용을 볼 수 있습니다.
 
 <br>
 <details>
