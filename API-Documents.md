@@ -1,1 +1,1 @@
-필수
+[gitbook에서 API 확인하기](https://seungjae-lee-1.gitbook.io/cloudlounge/)
