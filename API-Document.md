@@ -7,12 +7,12 @@
 <summary>user</summary>
 <div markdown="1">
 <br>
-<img width="827" alt="회원가입" src="https://user-images.githubusercontent.com/69967264/150260976-9fd59a3f-dca8-471d-80b1-3cab547e0f91.png">
-<img width="825" alt="로그인" src="https://user-images.githubusercontent.com/69967264/150260970-c1685788-4785-48e5-8c7c-e2bbc3cde580.png">
-<img width="825" alt="로그아웃" src="https://user-images.githubusercontent.com/69967264/150260958-79d58ef5-37f1-4d7a-9c66-ab1f4308988e.png">
-<img width="825" alt="회원정보 조회" src="https://user-images.githubusercontent.com/69967264/150260985-9475d2ad-1ed4-43a2-b80e-1143d213f70d.png">
-<img width="825" alt="회원정보 수정" src="https://user-images.githubusercontent.com/69967264/150260981-c5abe285-abef-42cd-b964-dd5fc0cf8566.png">
-<img width="825" alt="회원탈퇴" src="https://user-images.githubusercontent.com/69967264/150260986-a6e5e102-d726-497f-badc-4a4460e7887c.png">
+<img width="748" alt="회원가입" src="https://user-images.githubusercontent.com/69967264/150264571-9381d453-4859-4114-a9e1-234128dc8ce3.png">
+<img width="748" alt="로그인" src="https://user-images.githubusercontent.com/69967264/150264569-a4720a6c-196f-43da-a78a-8f746e2aba4c.png">
+<img width="748" alt="로그아웃" src="https://user-images.githubusercontent.com/69967264/150264560-e30c2650-09e8-42db-b9cb-bbb125375559.png">
+<img width="748" alt="회원조회" src="https://user-images.githubusercontent.com/69967264/150264574-efe39549-4809-4043-a030-d3f640e9ce51.png">
+<img width="748" alt="회원수정" src="https://user-images.githubusercontent.com/69967264/150264573-d82eb729-f17f-4466-b39f-39a6463399d0.png">
+<img width="748" alt="회원탈퇴" src="https://user-images.githubusercontent.com/69967264/150264575-ab4779d5-7c5b-46ea-90b8-1f7b29e5d714.png">
 </div>
 </details>
 
