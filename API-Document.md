@@ -44,6 +44,7 @@
 <summary>admin</summary>
 <div markdown="1">
 <br>
-내용물4
+<img width="748" alt="신고된 라운지" src="https://user-images.githubusercontent.com/69967264/150264010-d1ead319-765b-418e-bf0e-01fef7161f94.png">
+<img width="748" alt="신고된 라운지 삭제" src="https://user-images.githubusercontent.com/69967264/150264003-aadacf22-1cd7-45b1-8a01-b6525e5ab804.png">
 </div>
 </details>
