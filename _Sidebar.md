@@ -4,7 +4,7 @@
 
 * [Worklog](https://github.com/codestates/CloudLounge/wiki/Worklog)
 * [Team Rule](https://github.com/codestates/CloudLounge/wiki/Team-Rule)
-
+* [Tech Stacks](https://github.com/codestates/CloudLounge/wiki/Tech-Stacks)
 ### 기획
 
 * [Requirements](https://github.com/codestates/CloudLounge/wiki/Requirements)
@@ -13,6 +13,3 @@
 * [Wireframe](https://github.com/codestates/CloudLounge/wiki/Wireframe)
 * [Prototype](https://github.com/codestates/CloudLounge/wiki/Prototype)
 * [Final App View](https://github.com/codestates/CloudLounge/wiki/Final-App-View)
-
-
-### [Tech Stacks](https://github.com/codestates/CloudLounge/wiki/Tech-Stacks)
