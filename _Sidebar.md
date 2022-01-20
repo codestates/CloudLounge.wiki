@@ -11,7 +11,7 @@
 * [API Document](https://github.com/codestates/CloudLounge/wiki/API-Document)
 * [DB schema](https://github.com/codestates/CloudLounge/wiki/DB-Schema)
 * [Wireframe](https://github.com/codestates/CloudLounge/wiki/Wireframe)
-* [Prototype](https://github.com/codestates/CloudLounge/wiki/Wireframe)
+* [Prototype](https://github.com/codestates/CloudLounge/wiki/Prototype)
 * [Final App View](https://github.com/codestates/CloudLounge/wiki/Final-App-View)
 
 
