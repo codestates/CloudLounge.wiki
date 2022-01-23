@@ -7,12 +7,12 @@
 <summary>user</summary>
 <div markdown="1">
 <br>
-<img width="748" alt="회원가입" src="https://user-images.githubusercontent.com/69967264/150264571-9381d453-4859-4114-a9e1-234128dc8ce3.png">
-<img width="748" alt="로그인" src="https://user-images.githubusercontent.com/69967264/150264569-a4720a6c-196f-43da-a78a-8f746e2aba4c.png">
-<img width="748" alt="로그아웃" src="https://user-images.githubusercontent.com/69967264/150264560-e30c2650-09e8-42db-b9cb-bbb125375559.png">
-<img width="748" alt="회원조회" src="https://user-images.githubusercontent.com/69967264/150264574-efe39549-4809-4043-a030-d3f640e9ce51.png">
-<img width="748" alt="회원수정" src="https://user-images.githubusercontent.com/69967264/150264573-d82eb729-f17f-4466-b39f-39a6463399d0.png">
-<img width="748" alt="회원탈퇴" src="https://user-images.githubusercontent.com/69967264/150264575-ab4779d5-7c5b-46ea-90b8-1f7b29e5d714.png">
+<img width="600" alt="회원가입" src="https://user-images.githubusercontent.com/69967264/150670946-41792515-7e1b-4fea-8925-76c46192d942.png">
+<img width="598" alt="로그인" src="https://user-images.githubusercontent.com/69967264/150670942-def509ca-8097-4101-a5b8-8ba5cf19cc13.png">
+<img width="598" alt="로그아웃" src="https://user-images.githubusercontent.com/69967264/150670937-e0089a4b-933c-463c-95fc-b75fa94697ec.png">
+<img width="598" alt="회원정보" src="https://user-images.githubusercontent.com/69967264/150670948-02c85334-9857-4477-a000-79b06f3bc4ed.png">
+<img width="598" alt="정보수정" src="https://user-images.githubusercontent.com/69967264/150670944-d6518422-6ede-4267-af84-b7b6483f51cc.png">
+<img width="598" alt="회원탈퇴" src="https://user-images.githubusercontent.com/69967264/150670949-9dc4c413-294a-401d-b4cd-719a4eec22b0.png">
 </div>
 </details>
 
@@ -22,8 +22,8 @@
 <summary>oauth</summary>
 <div markdown="1">
 <br>
-<img width="748" alt="네이버" src="https://user-images.githubusercontent.com/69967264/150263105-86539307-c3ec-4ac6-a966-8e5e4d1f4fc5.png">
-<img width="748" alt="카카오" src="https://user-images.githubusercontent.com/69967264/150263154-9062c31a-7fae-4fb6-b69a-814ea5b5fe30.png">
+<img width="598" alt="네이버로그인" src="https://user-images.githubusercontent.com/69967264/150670956-e348ab64-3ac3-4e73-99f1-1ee2096c1fb8.png">
+<img width="598" alt="카카오로그인" src="https://user-images.githubusercontent.com/69967264/150670960-d5b9140a-c1f3-4401-b121-bcc5ab2e7f7e.png">
 </div>
 </details>
 
@@ -32,10 +32,10 @@
 <summary>lounge</summary>
 <div markdown="1">
 <br>
-<img width="748" alt="전체라운지" src="https://user-images.githubusercontent.com/69967264/150263666-5c71f0a8-7435-4e3e-baf8-fff9f5694dad.png">
-<img width="748" alt="특정라운지" src="https://user-images.githubusercontent.com/69967264/150263669-0e0c6242-5056-4d63-a57a-d9a3be6aacd9.png">
-<img width="748" alt="댓글쓰기" src="https://user-images.githubusercontent.com/69967264/150263647-5cf1e54f-df02-47f8-9d2a-9fa4e7ab7115.png">
-<img width="748" alt="신고하기" src="https://user-images.githubusercontent.com/69967264/150263663-63035e6a-5c6e-4549-bbbd-52cbba23d0eb.png">
+<img width="598" alt="전체 라운지 조회" src="https://user-images.githubusercontent.com/69967264/150670969-5fedd4ce-ef6b-4631-a524-7b0edf04c3fa.png">
+<img width="598" alt="특정 라운지 조회" src="https://user-images.githubusercontent.com/69967264/150670971-d4ed4667-70a5-48b6-8136-dc6e7a271eef.png">
+<img width="598" alt="댓글쓰기" src="https://user-images.githubusercontent.com/69967264/150670966-3ade4998-7e2b-4a37-9f24-773172157579.png">
+<img width="598" alt="신고하기" src="https://user-images.githubusercontent.com/69967264/150670968-8acc995e-053d-4c9c-80e8-80103246ed24.png">
 </div>
 </details>
 
@@ -44,7 +44,7 @@
 <summary>admin</summary>
 <div markdown="1">
 <br>
-<img width="748" alt="신고된 라운지" src="https://user-images.githubusercontent.com/69967264/150264010-d1ead319-765b-418e-bf0e-01fef7161f94.png">
-<img width="748" alt="신고된 라운지 삭제" src="https://user-images.githubusercontent.com/69967264/150264003-aadacf22-1cd7-45b1-8a01-b6525e5ab804.png">
+<img width="598" alt="신고 라운지 삭제" src="https://user-images.githubusercontent.com/69967264/150670928-46e6a863-5962-4cd4-88a8-adf3d5ad39f2.png">
+<img width="598" alt="신고 라운지 정보" src="https://user-images.githubusercontent.com/69967264/150670933-7bb8da22-bf04-46d8-9db6-77b888c0db6e.png">
 </div>
 </details>
