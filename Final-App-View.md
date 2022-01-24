@@ -1,1 +1,7 @@
-옵션(마무리단계에서 작성하기)
+<details>
+<summary>Main Page</summary>
+<div markdown="1">
+<br>
+<img width="600" alt="Main Page" src="https://user-images.githubusercontent.com/70005144/150749827-bd5e8f7d-c51b-4792-bbbe-910dee0c74a6.png">
+</div>
+</details>
