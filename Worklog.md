@@ -67,7 +67,6 @@
     - DB diagram 작성
     - API document 작성
     - github wiki 작성 
-  - Front
   - **Back**
     - 회원가입, 로그인, 로그아웃 api 및 기능 구현
     - 회원정보 조회, 회원정보수정, 회원탈퇴 기능 및 api 구현 
